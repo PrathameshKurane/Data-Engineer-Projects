@@ -1,5 +1,5 @@
 # 🏦 Banking Data Engineering Project
-....
+
 ## 📌 Project Overview
 
 The Banking Data Management System is a SQL-based data engineering project designed to manage and organize banking-related information, including customer details, bank accounts, loan records, payment activities, and financial transactions.
