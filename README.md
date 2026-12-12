@@ -10,6 +10,7 @@ It simulates a real-world banking data environment where multiple business entit
 
 ## 🎯 Business Objectives
 
+
 - Maintain centralized customer and account information.
 - Manage customer banking transactions and payment records.
 - Track loan details and associated customer information.
